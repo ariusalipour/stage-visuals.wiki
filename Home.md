@@ -1,8 +1,11 @@
 # Stage Visuals user guide
 
-Stage Visuals turns practical-shooting footage into a vertical video with timed events, scoring, and a configurable Stage HUD. Import, analysis, preview, and export run locally on your computer.
+Stage Visuals turns practical-shooting footage into a vertical video with timed
+events, scoring, and a configurable Stage HUD. Import, analysis, preview, and
+export run locally on your computer.
 
-> This guide describes the public Windows beta, `0.1.0-beta.1`. Stage Visuals assists video editing; always use official match results as the scoring record.
+> This guide describes the public Windows beta, `0.1.0-beta.1`. Stage Visuals
+> assists video editing; always use official match results as the scoring record.
 
 ## Start here
 
